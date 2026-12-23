@@ -1,5 +1,7 @@
 # Bone Crown
 
+**English** · [Français](README.fr.md)
+
 **Play at [bonecrown.org](https://bonecrown.org)**: free, in your browser, on a computer or a phone.
 
 Bone Crown is a pirate trick-taking card game for 3 to 8 players. Each round, everyone secretly
@@ -53,12 +55,6 @@ For a rules question, list the cards in the order they were played.
 **Issues are public.** Never post your password, your recovery code, or a private table's code or
 links. For a security problem or anything about your account, write to
 [contact@bonecrown.org](mailto:contact@bonecrown.org) instead.
-
-## En français
-
-Bone Crown est un jeu de plis et de pirates pour 3 à 8 joueurs, gratuit et jouable dans le
-navigateur sur [bonecrown.org](https://bonecrown.org). Pour signaler un bug ou proposer une idée,
-[ouvrez un ticket](https://github.com/Blubster/bone-crown/issues/new) en français ou en anglais.
 
 ## Legal
 
