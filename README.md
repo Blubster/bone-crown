@@ -1,20 +1,20 @@
-# Bone Crown
+# 🏴‍☠️ Bone Crown
 
-**English** · [Français](README.fr.md)
+🇬🇧 **English** · 🇫🇷 [Français](README.fr.md)
 
 **Play at [bonecrown.org](https://bonecrown.org)**: free, in your browser, on a computer or a phone.
 
 Bone Crown is a pirate trick-taking card game for 3 to 8 players. Each round, everyone secretly
 bids how many tricks they will win, then tries to win exactly that many.
 
-- **Play with friends**: create a private table and share its code or link.
-- **Play with anyone**: join or watch a public table from the home page.
-- **Play with bots**: fill empty seats with Easy, Medium or Hard bots. They never see your cards,
+- 👥 **Play with friends**: create a private table and share its code or link.
+- 🌍 **Play with anyone**: join or watch a public table from the home page.
+- 🤖 **Play with bots**: fill empty seats with Easy, Medium or Hard bots. They never see your cards,
   yet the Hard ones are very tough to beat. Give them a try!
-- **Make it your game**: six game lengths and three ready-made decks, or build your own.
-- **No sign-up needed**: an optional account, with no email, saves your stats and puts you on
+- 🃏 **Make it your game**: six game lengths and three ready-made decks, or build your own.
+- 🏆 **No sign-up needed**: an optional account, with no email, saves your stats and puts you on
   the leaderboard.
-- **In English and French.**
+- 💬 **In English and French.**
 
 ## Choose your game
 

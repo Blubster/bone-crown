@@ -1,6 +1,6 @@
-# Bone Crown
+# 🏴‍☠️ Bone Crown
 
-[English](README.md) · **Français**
+🇬🇧 [English](README.md) · 🇫🇷 **Français**
 
 **Jouez sur [bonecrown.org](https://bonecrown.org)** : gratuit, dans votre navigateur, sur ordinateur
 ou sur téléphone.
@@ -9,15 +9,15 @@ Bone Crown est un jeu de cartes et de plis sur le thème des pirates, pour 3 à 
 manche, chacun parie en secret sur le nombre de plis qu'il va remporter, puis essaie d'en remporter
 exactement autant.
 
-- **Jouez entre amis** : créez une table privée et partagez son code ou son lien.
-- **Jouez avec tout le monde** : rejoignez ou regardez une table publique depuis la page d'accueil.
-- **Jouez avec des bots** : complétez la table avec des bots de niveau Facile, Moyen ou Difficile.
+- 👥 **Jouez entre amis** : créez une table privée et partagez son code ou son lien.
+- 🌍 **Jouez avec tout le monde** : rejoignez ou regardez une table publique depuis la page d'accueil.
+- 🤖 **Jouez avec des bots** : complétez la table avec des bots de niveau Facile, Moyen ou Difficile.
   Ils ne voient jamais vos cartes, et pourtant les bots difficiles sont très durs à battre.
   Saurez-vous relever le défi ?
-- **Composez votre partie** : six durées de partie et trois paquets prêts à jouer, ou créez le vôtre.
-- **Aucune inscription nécessaire** : un compte facultatif, sans e-mail, enregistre vos statistiques
+- 🃏 **Composez votre partie** : six durées de partie et trois paquets prêts à jouer, ou créez le vôtre.
+- 🏆 **Aucune inscription nécessaire** : un compte facultatif, sans e-mail, enregistre vos statistiques
   et vous fait entrer au classement.
-- **En français et en anglais.**
+- 💬 **En français et en anglais.**
 
 ## Choisissez votre partie
 
