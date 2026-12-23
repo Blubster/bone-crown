@@ -12,7 +12,8 @@ exactement autant.
 - **Jouez entre amis** : créez une table privée et partagez son code ou son lien.
 - **Jouez avec tout le monde** : rejoignez ou regardez une table publique depuis la page d'accueil.
 - **Jouez avec des bots** : complétez la table avec des bots de niveau Facile, Moyen ou Difficile.
-  Ils ne voient jamais vos cartes.
+  Ils ne voient jamais vos cartes, et pourtant les bots difficiles sont très durs à battre.
+  Saurez-vous relever le défi ?
 - **Composez votre partie** : six durées de partie et trois paquets prêts à jouer, ou créez le vôtre.
 - **Aucune inscription nécessaire** : un compte facultatif, sans e-mail, enregistre vos statistiques
   et vous fait entrer au classement.
@@ -49,16 +50,17 @@ Ce dépôt sert à suivre les bugs et les idées. Le code source du jeu n'est pa
 Pour un bug, merci d'indiquer :
 
 - ce qui s'est passé, et ce que vous attendiez
-- la durée de partie et le paquet, si c'est arrivé pendant une partie
 - votre appareil et votre navigateur
-- l'heure approximative, avec votre fuseau horaire
+- quand c'est arrivé, à peu près
+- le code de la table, si vous étiez à une table (ou votre nom de joueur, si vous n'avez plus le code)
 - une capture d'écran, si vous en avez une
 
-Pour une question de règles, listez les cartes dans l'ordre où elles ont été jouées.
+Si vous pensez que le jeu a mal appliqué une règle, précisez la manche et les cartes du pli.
 
-**Les tickets sont publics.** N'y publiez jamais votre mot de passe, votre code de récupération, ni
-le code ou les liens d'une table privée. Pour un problème de sécurité ou toute question sur votre
-compte, écrivez plutôt à [contact@bonecrown.org](mailto:contact@bonecrown.org).
+**Les tickets sont publics.** N'y publiez jamais votre mot de passe ni votre code de récupération,
+et attendez que tout le monde ait fini de jouer avant d'y publier le code ou les liens d'une table
+privée. Pour un problème de sécurité ou toute question sur votre compte, écrivez plutôt à
+[contact@bonecrown.org](mailto:contact@bonecrown.org).
 
 ## Mentions légales
 

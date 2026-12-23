@@ -9,7 +9,8 @@ bids how many tricks they will win, then tries to win exactly that many.
 
 - **Play with friends**: create a private table and share its code or link.
 - **Play with anyone**: join or watch a public table from the home page.
-- **Play with bots**: fill empty seats with Easy, Medium or Hard bots. They never see your cards.
+- **Play with bots**: fill empty seats with Easy, Medium or Hard bots. They never see your cards,
+  yet the Hard ones are very tough to beat. Give them a try!
 - **Make it your game**: six game lengths and three ready-made decks, or build your own.
 - **No sign-up needed**: an optional account, with no email, saves your stats and puts you on
   the leaderboard.
@@ -45,16 +46,16 @@ This repository is where bugs and ideas are tracked. The game's source code is n
 bug, please include:
 
 - what happened, and what you expected instead
-- the game length and deck, if it happened during a game
 - your device and browser
-- roughly when it happened, with your time zone
+- roughly when it happened
+- the table code, if you were at a table (or your player name, if you no longer have the code)
 - a screenshot, if you have one
 
-For a rules question, list the cards in the order they were played.
+If you think the game got a rule wrong, tell us the round and which cards were in the trick.
 
-**Issues are public.** Never post your password, your recovery code, or a private table's code or
-links. For a security problem or anything about your account, write to
-[contact@bonecrown.org](mailto:contact@bonecrown.org) instead.
+**Issues are public.** Never post your password or your recovery code, and wait until everyone has
+finished playing before you post a private table's code or links. For a security problem or anything
+about your account, write to [contact@bonecrown.org](mailto:contact@bonecrown.org) instead.
 
 ## Legal
 
