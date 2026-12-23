@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or account problem / Sécurité ou compte
+    url: https://github.com/Blubster/bone-crown#readme
+    about: Please do not open an issue. Write to contact@bonecrown.org / N'ouvrez pas de ticket, écrivez à contact@bonecrown.org

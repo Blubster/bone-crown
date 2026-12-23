@@ -42,7 +42,7 @@ With many players, the deck can run short, and the biggest rounds deal fewer car
 
 This repository is where bugs and ideas are tracked. The game's source code is not public.
 
-[Open an issue](https://github.com/Blubster/bone-crown/issues/new), in English or French. For a
+[Open an issue](https://github.com/Blubster/bone-crown/issues/new/choose), in English or French. For a
 bug, please include:
 
 - what happened, and what you expected instead

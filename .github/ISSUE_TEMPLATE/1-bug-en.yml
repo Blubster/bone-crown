@@ -1,0 +1,34 @@
+name: Report a bug
+description: Something went wrong, or the game got a rule wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Never post your password or your recovery code. For a security problem or anything about your account, write to contact@bonecrown.org instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Also tell us what you expected instead. If the game got a rule wrong, give the round and the cards in the trick. You can paste a screenshot here.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15, Safari
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Roughly when did it happen?
+      placeholder: Today, around 9 pm
+    validations:
+      required: true
+  - type: input
+    id: table
+    attributes:
+      label: Table code
+      description: If you were at a table. If you no longer have the code, give your player name. For a private table, wait until everyone has finished playing before you post its code.

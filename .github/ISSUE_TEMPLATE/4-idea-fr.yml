@@ -1,0 +1,11 @@
+name: Proposer une idée
+description: Quelque chose que vous aimeriez voir dans le jeu.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Quelle est votre idée ?
+      description: Dites-nous ce que vous aimeriez, et ce que cela améliorerait.
+    validations:
+      required: true

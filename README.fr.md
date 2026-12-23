@@ -46,7 +46,7 @@ moins de cartes.
 
 Ce dépôt sert à suivre les bugs et les idées. Le code source du jeu n'est pas public.
 
-[Ouvrez un ticket](https://github.com/Blubster/bone-crown/issues/new), en français ou en anglais.
+[Ouvrez un ticket](https://github.com/Blubster/bone-crown/issues/new/choose), en français ou en anglais.
 Pour un bug, merci d'indiquer :
 
 - ce qui s'est passé, et ce que vous attendiez
